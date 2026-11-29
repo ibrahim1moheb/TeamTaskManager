@@ -112,6 +112,11 @@ internal class StaffMenu
             Console.Write("Enter new title: ");
             string newTitle = Console.ReadLine();
 
+        if (string.IsNullOrWhiteSpace(newTitle))
+        {
+            Console.WriteLine("Title cannot be empty.");
+            return;
+
             Console.Write("Enter suffix (or press Enter to skip): ");
             string suffix = Console.ReadLine();
 
